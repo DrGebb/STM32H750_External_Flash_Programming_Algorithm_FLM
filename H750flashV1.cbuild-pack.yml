@@ -1,0 +1,8 @@
+cbuild-pack:
+  resolved-packs:
+    - resolved-pack: ARM::CMSIS@6.4.0
+      selected-by-pack:
+        - ARM::CMSIS
+    - resolved-pack: Keil::STM32H7xx_DFP@4.1.3
+      selected-by-pack:
+        - Keil::STM32H7xx_DFP@4.1.3

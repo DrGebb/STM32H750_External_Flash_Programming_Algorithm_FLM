@@ -1,0 +1,42 @@
+# A project translates into one executable or library.
+project:
+  device: ""
+  
+  define:
+    - FLASH_MEM
+    - STM32H750xx
+
+
+
+  add-path:
+    - ./flash_flm/
+
+  groups:
+    - group: Source Files
+      files:
+        - file: ./flash_flm/FlashDev.c
+        - file: ./flash_flm/FlashPrg.c
+
+  # List components to use for your application.
+  # A software component is a re-usable unit that may be configurable.
+  components:
+    - component: ARM::CMSIS:CORE
+  
+  linker:
+    - script: ./flash_flm/Target.lin
+
+  # List executable file formats to be generated.
+  output:
+    type:
+      - elf
+      - hex
+      - map
+
+
+  executes:
+      - execute: GenerateFLM
+        run: ${CMAKE_COMMAND} -E copy "$input(0)$" "$output(0)$"
+        input:
+          - $elf()$
+        output:
+          - $OutDir()$/PY25Q64HA_STM32H750_QSPI.FLM

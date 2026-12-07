@@ -1,0 +1,27 @@
+default:
+
+  misc:
+    - for-compiler: AC6
+      C-CPP:
+        - -Os
+        - -ffreestanding
+        - -fropi
+        - -frwpi
+        - -fno-builtin
+        - -fno-exceptions
+        - -fno-unwind-tables
+        - -fno-asynchronous-unwind-tables
+        - -Wno-macro-redefined
+        - -Wno-pragma-pack
+        - -Wno-parentheses-equality
+        - -Wno-license-management
+      C:
+        - -std=gnu11
+      ASM:
+        - -masm=auto
+      Link:
+        - --no_scanlib
+        - --diag_suppress=L6305,L6314W,L6914W
+        - --map
+        - --info=summarysizes,sizes,totals
+        - --summary_stderr
