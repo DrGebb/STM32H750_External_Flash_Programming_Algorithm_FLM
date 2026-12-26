@@ -126,3 +126,27 @@ Verified on hardware with `pyOCD` (CMSIS-DAP, SWD @ 10 MHz) via `CMSIS Load`:
 * Combined `.hex` image spanning internal Flash (`0x08000000`, 128 KB sector) and external `PY25Q64HA` (`0x90000000`, 4 KB sector) flashed cleanly:
   `Erased 135168 bytes (2 sectors), programmed 28672 bytes (25 pages), identical 0 bytes (0 pages)`
 * Runtime verification in Memory-Mapped mode (`0x90000000`) after reset confirmed **0 mismatches** (`g_flm_verify_ok = true`).
+## License
+
+Copyright (c) 2026 DrGebb
+
+My original code and documentation in this repository (the PY25Q64HA / QUADSPI flash algorithm, build configuration and this README) are released under the **MIT License**, see [LICENSE](LICENSE).
+
+### Third-party files
+
+These files are not relicensed under MIT:
+
+| File | Origin | License |
+|---|---|---|
+| `flash_flm/FlashOS.h` | Arm | Permissive, see the file header |
+| `flash_flm/stm32h7xx.h`, `stm32h750xx.h` | STMicroelectronics | Apache-2.0 |
+| `flash_flm/Target.lin` | `Keil::STM32H7xx_DFP` flash algorithm template | See the pack license |
+| `RTE/` | Generated from CMSIS Packs | See file headers |
+
+CMSIS Packs are not included and are downloaded at build time under their own licenses.
+
+### Toolchain notice
+
+Built with Keil MDK v6 (CMSIS-Toolbox, Arm Compiler for Embedded 6.24) under the MDK-Community (non-commercial) license. Commercial use of the Arm tools requires a paid license (MDK Essential / Professional), see [Keil MDK](https://www.keil.arm.com/keil-mdk).
+
+No prebuilt `.FLM` or firmware is distributed. Build it from source.
