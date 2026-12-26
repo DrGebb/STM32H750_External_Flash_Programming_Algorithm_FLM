@@ -1,3 +1,5 @@
+ * @note    Based on the Arm CMSIS flash programming algorithm template.
+ *          Modified by DrGebb, 2026. This is an altered version.
 /**
  * @file    FlashPrg.c
  * @brief   Flash Programming Functions for Puya PY25Q64HA on STM32H750 (QUADSPI).
