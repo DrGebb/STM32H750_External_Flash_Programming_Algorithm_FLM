@@ -1,3 +1,11 @@
+/***********************************************************************/
+/*  This file is part of the ARM Toolchain package                     */
+/*  Copyright (c) 2011 Keil - An ARM Company. All rights reserved.     */
+/***********************************************************************/
+/*                                                                     */
+/*  FlashDev.c:  Device Description for ST STM32h7xx Flash             */
+/*                                                                     */
+/***********************************************************************/
 /*
  * FlashDev.c: device description for PY25Q64HA (8 MB, 0x90000000)
  * on STM32H750 QUADSPI.
