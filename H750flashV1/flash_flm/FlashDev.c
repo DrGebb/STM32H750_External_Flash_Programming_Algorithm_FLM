@@ -1,7 +1,11 @@
-/***********************************************************************/
-/*  FlashDev.c: Device Description for PY25Q64HA on STM32H750 (QUADSPI)*/
-/***********************************************************************/
-
+/*
+ * FlashDev.c: device description for PY25Q64HA (8 MB, 0x90000000)
+ * on STM32H750 QUADSPI.
+ *
+ * Based on the Arm CMSIS flash programming algorithm template.
+ * Modified by DrGebb, 2026. This is an altered version,
+ * not the original Arm software.
+ */
 #include "FlashOS.h"
 
 #ifdef FLASH_MEM
